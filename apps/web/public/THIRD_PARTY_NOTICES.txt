@@ -1,0 +1,14 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+============================================
+
+Postapad bundles the following third-party open-source packages and static assets.
+
+1. Runtime npm Packages
+-----------------------
+- @preact/signals-core@1.14.5 (MIT) — https://preactjs.com
+- @preact/signals@2.11.4 (MIT) — https://preactjs.com
+- preact@10.29.8 (MIT) — https://preactjs.com
+
+2. Bundled Static Assets
+------------------------
+(None bundled yet.)

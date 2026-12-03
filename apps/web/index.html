@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none';"
+    />
+    <meta name="theme-color" content="#1e1e1e" />
+    <meta name="app-build" content="__APP_BUILD__" />
+    <meta name="app-commit" content="__APP_COMMIT__" />
+    <title>Postapad</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot-skeleton" aria-busy="true">Loading Postapad…</div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

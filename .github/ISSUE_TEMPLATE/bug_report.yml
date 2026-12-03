@@ -1,0 +1,32 @@
+name: Bug report / 버그 신고
+description: Report a bug or unexpected behavior in Postapad / Postapad의 버그나 예상치 못한 동작을 신고합니다.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Public notice / 공개 안내**: GitHub issues are public. Do **not** paste private notes, personal filenames, or API keys. Use **Help ▸ Debug information** in Postapad to scrub personal data before pasting.
+        > GitHub 이슈는 전체 공개됩니다. 개인 메모 내용, 파일명, API 키를 붙여 넣지 마시고 앱 내 **도움말 ▸ 디버그 정보**의 개인정보 가리기 기능을 사용해 주세요.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened? / 어떤 문제가 발생했나요?
+      description: Briefly describe what went wrong and what you expected. / 발생한 문제와 기대했던 동작을 간단히 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (optional) / 재현 방법 (선택)
+      placeholder: |
+        1. Open...
+        2. Click...
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / 환경 정보 (Help ▸ Debug information)
+      description: Pre-filled when opened from Postapad, or paste scrubbed JSON here. / 앱에서 열면 자동 입력되며, 직접 가린 JSON을 붙여 넣을 수 있습니다.
+    validations:
+      required: false

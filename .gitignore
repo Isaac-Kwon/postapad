@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+release/
+*.tsbuildinfo
+
+# Test & coverage outputs
+coverage/
+playwright-report/
+test-results/
+
+# Private and local user samples (HARD RULE: never commit or expose)
+samples/
+samples/private/
+
+# Local environment & OS files
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+*.log
