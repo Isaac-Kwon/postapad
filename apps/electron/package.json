@@ -8,6 +8,6 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@postapad/core": "0.1.0"
+    "@postapad/core": "0.2.0"
   }
 }

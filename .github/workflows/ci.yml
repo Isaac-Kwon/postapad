@@ -42,3 +42,20 @@ jobs:
 
       - name: Check vendor chunk hash stability
         run: npm run check:hash-stability
+
+      - name: Install Playwright browsers (with 1 retry)
+        run: |
+          npx playwright install --with-deps chromium webkit || npx playwright install --with-deps chromium webkit
+
+      - name: Run Playwright E2E tests
+        run: npm run e2e
+
+      - name: Upload Playwright report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7

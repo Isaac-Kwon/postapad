@@ -12,15 +12,20 @@
     "preview": "npm -w @postapad/web run preview",
     "test": "node scripts/vitest.mjs run",
     "test:watch": "node scripts/vitest.mjs",
+    "e2e": "playwright test",
     "typecheck": "npm -w @postapad/core run build && npm -w @postapad/web run typecheck && npm -w @postapad/electron run typecheck",
     "lint": "npm run typecheck",
     "i18n:extract": "node scripts/i18n-extract.mjs",
     "i18n:check": "node scripts/i18n-extract.mjs --check",
     "check:hash-stability": "node scripts/check-hash-stability.mjs",
+    "icons": "node scripts/generate-icons.mjs",
     "notices": "node scripts/third-party-notices.mjs"
   },
   "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/markdown-it": "^14.1.2",
     "@types/node": "^24.0.0",
+    "markdown-it": "^14.1.0",
     "typescript": "^5.8.3",
     "vitest": "^3.2.7"
   }

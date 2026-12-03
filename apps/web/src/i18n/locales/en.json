@@ -1,5 +1,10 @@
 {
   "app.name": "Postapad",
   "app.privacyNotice": "Your data never leaves this device.",
-  "app.tagline": "Local-first markdown notes and sticky board."
+  "app.projectLink": "Project repository",
+  "app.tagline": "Local-first markdown notes and sticky board.",
+  "note.quickImport": "Quick import test",
+  "settings.metadataFormat": "Metadata format",
+  "status.offline": "Offline",
+  "status.online": "Online"
 }

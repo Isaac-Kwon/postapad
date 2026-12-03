@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.2.0",
+    "date": "2026-12-03",
+    "en": "Added PWA manifest, origin-scoped Service Worker, IndexedDB/OPFS local storage layer, selectable frontmatter/sidecar note format engine, and strict CSP/XSS E2E security baseline.",
+    "ko": "PWA 매니페스트, origin 격리 Service Worker, IndexedDB/OPFS 로컬 저장소 계층, 선택형 frontmatter/sidecar 노트 형식 엔진, 엄격한 CSP/XSS E2E 보안 기본선을 추가했습니다."
+  },
+  {
     "version": "0.1.0",
     "date": "2026-12-03",
     "en": "Initial Postapad project foundation.",

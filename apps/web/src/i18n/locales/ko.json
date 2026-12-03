@@ -1,5 +1,10 @@
 {
   "app.name": "Postapad",
   "app.privacyNotice": "데이터는 이 기기 밖으로 나가지 않습니다.",
-  "app.tagline": "로컬 우선 마크다운 메모 및 포스트잇 보드."
+  "app.projectLink": "프로젝트 저장소",
+  "app.tagline": "로컬 우선 마크다운 메모 및 포스트잇 보드.",
+  "note.quickImport": "빠른 가져오기 테스트",
+  "settings.metadataFormat": "메타데이터 형식",
+  "status.offline": "오프라인",
+  "status.online": "온라인"
 }

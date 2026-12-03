@@ -51,15 +51,24 @@ body,
 }
 
 .shell-card {
-  max-width: 520px;
+  width: 100%;
+  max-width: 560px;
   padding: 24px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 8px;
 }
 
+.shell-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
 .shell-card h1 {
-  margin: 0 0 8px;
+  margin: 0;
   font-size: 1.35rem;
 }
 
@@ -67,4 +76,69 @@ body,
   margin: 0 0 8px;
   color: var(--text-muted);
   line-height: 1.5;
+}
+
+.status-badge {
+  font-size: 0.78rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.shell-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.shell-controls button {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.shell-controls a {
+  color: var(--accent);
+}
+
+.shell-import-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.shell-card textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.shell-preview {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.shell-preview h2 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.shell-preview pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
 }

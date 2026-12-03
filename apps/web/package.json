@@ -1,6 +1,6 @@
 {
   "name": "@postapad/web",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -11,7 +11,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.node.json --noEmit"
   },
   "dependencies": {
-    "@postapad/core": "0.1.0",
+    "@postapad/core": "0.2.0",
     "@preact/signals": "^2.2.0",
     "preact": "^10.26.9"
   },
